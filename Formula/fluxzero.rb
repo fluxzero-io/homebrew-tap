@@ -5,13 +5,13 @@ class Fluxzero < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fluxzero-io/fluxzero-cli/releases/download/1.21.38/flux-macos-arm64"
-      sha256 "f082ea1d05eb1dd2709ee30e186c8e2fe4961d7663b89f6d31df2f9f48ddcbc6"
+      url "https://github.com/fluxzero-io/fluxzero-cli/releases/download/1.21.39/flux-macos-arm64"
+      sha256 "b3e7b3ec2f918328597dc2e369f8d57002be6ca2e75fca9a36a0787989713512"
     end
 
     on_intel do
-      url "https://github.com/fluxzero-io/fluxzero-cli/releases/download/1.21.38/flux-macos-amd64"
-      sha256 "07b3324f5eaac711031cf39b194274ab181a0de43d0835f5c0febac6e8df0b51"
+      url "https://github.com/fluxzero-io/fluxzero-cli/releases/download/1.21.39/flux-macos-amd64"
+      sha256 "7705e769977f087e5b05b745ead5db8c936c52cb954be4083f971db59c90231d"
     end
   end
 
@@ -19,8 +19,8 @@ class Fluxzero < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/fluxzero-io/fluxzero-cli/releases/download/1.21.38/flux-linux-amd64"
-      sha256 "ca7d2d158247c4588c9ab69abc6784571c733de8ed24e2ca1cf5ed29d3b036e0"
+      url "https://github.com/fluxzero-io/fluxzero-cli/releases/download/1.21.39/flux-linux-amd64"
+      sha256 "80a56ace4c9d20f8b56355912cd8a2f1b9579eededfddc8a7b7778c4cab1036d"
     end
   end
 
