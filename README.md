@@ -33,7 +33,7 @@ brew uninstall fluxzero
 Formula updates are generated from immutable, tested artifacts published by the
 [Fluxzero CLI](https://github.com/fluxzero-io/fluxzero-cli) release pipeline.
 
-Captain Patch maintains GitHub Actions through [the repository configuration](.mrpatch.yml).
+Captain Patch discovers GitHub Actions automatically.
 Regular updates use GitHub auto-merge. All three platforms must pass the audit,
 installation and command tests against the current `main`. Major updates require
 separate review. Formula releases follow the same platform checks.
